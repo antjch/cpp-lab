@@ -1,3 +1,8 @@
+#include "counters.h"
+#include "macros.h"
+#include "scope_guard.h"
+#include "traced.h"
+#include "tracked_resource.h"
 
 #include <exception>
 #include <functional>
@@ -7,12 +12,6 @@
 #include <string>
 #include <utility>
 #include <vector>
-
-#include "counters.h"
-#include "macros.h"
-#include "scope_guard.h"
-#include "traced.h"
-#include "tracked_resource.h"
 
 // ===== Language mechanics experiments =====
 
@@ -264,21 +263,21 @@ int main() {
     std::cin.tie(nullptr);
 
     experiment_copy_vs_move();
-    //experiment_copy_vs_move_assign();
-    //experiment_pass_by_value();
-    //experiment_refs();
-    //experiment_return_value_optimization();
-    //experiment_pass_through();
-    //experiment_vector_growth();
+    experiment_copy_vs_move_assign();
+    experiment_pass_by_value();
+    experiment_refs();
+    experiment_return_value_optimization();
+    experiment_pass_through();
+    experiment_vector_growth();
 
-    //experiment_unique_ptr_move();
-    //experiment_shared_ptr_counts();
-    //experiment_shared_ptr_cycle_leak_demo();
-    //experiment_weak_ptr_break_cycle();
-    //experiment_raii_exception_cleanup();
-    //experiment_custom_deleter();
-    //experiment_scope_guard();
-    //experiment_vector_of_unique_ptr();
+    experiment_unique_ptr_move();
+    experiment_shared_ptr_counts();
+    experiment_shared_ptr_cycle_leak_demo();
+    experiment_weak_ptr_break_cycle();
+    experiment_raii_exception_cleanup();
+    experiment_custom_deleter();
+    experiment_scope_guard();
+    experiment_vector_of_unique_ptr();
 
     return 0;
 }
