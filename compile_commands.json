@@ -1,0 +1,22 @@
+[
+    {
+        "directory": "/home/youruser/path/to/language-deep-dive-lab",
+        "command": "g++ -std=c++20 -Wall -Wextra -Wshadow -Wconversion -Wpedantic -O0 -g -Iinclude -c main.cpp",
+        "file": "main.cpp"
+    },
+    {
+        "directory": "/home/youruser/path/to/language-deep-dive-lab",
+        "command": "g++ -std=c++20 -Wall -Wextra -Wshadow -Wconversion -Wpedantic -O0 -g -Iinclude -c tracing_type.cpp",
+        "file": "counters.cpp"
+    },
+    {
+        "directory": "/home/youruser/path/to/language-deep-dive-lab",
+        "command": "g++ -std=c++20 -Wall -Wextra -Wshadow -Wconversion -Wpedantic -O0 -g -Iinclude -c experiments.cpp",
+        "file": "traced.cpp"
+    },
+    {
+        "directory": "/home/youruser/path/to/language-deep-dive-lab",
+        "command": "g++ -std=c++20 -Wall -Wextra -Wshadow -Wconversion -Wpedantic -O0 -g -Iinclude -c main.cpp",
+        "file": "tracked_resource.cpp"
+    }
+]
